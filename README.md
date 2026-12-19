@@ -70,25 +70,25 @@ The following data-cleaning operations were performed:
 12. Which professions generate the highest sales?
 13. Which are the top 10 products by total orders?
 
-## 📈 Project Visualizations
+## 📊 Project Visualizations
 
 ### 1. Exploratory Data Analysis
-![EDA](Images/EDA.jpeg)
+![EDA](EDA.jpeg)
 
 ### 2. Data Cleaning
-![Data Cleaning](Images/Data_Cleaning.jpeg)
+![Data Cleaning](Data_Cleaning.jpeg)
 
 ### 3. Age Group Analysis
-![Age Group](Images/Age_Group.jpeg)
+![Age Group](Age_Group.jpeg)
 
-### 4. State-wise Analysis
-![State Analysis](Images/State_Wise_Analysis.jpeg)
+### 4. State-Wise Analysis
+![State Analysis](State_Wise_Analysis.jpeg)
 
 ### 5. Product Category Analysis
-![Product Category](Images/Product_Category.jpeg)
+![Product Category](Product_Category.jpeg)
 
 ### 6. Profession Analysis
-![Profession](Images/Profession.jpeg)
+![Profession](Profession.jpeg)
 
 ## 🔍 Key Insights
 
