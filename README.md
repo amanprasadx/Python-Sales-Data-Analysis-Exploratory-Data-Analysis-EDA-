@@ -88,7 +88,8 @@ The following data-cleaning operations were performed:
 ![Product Category](Product_Category.jpeg)
 
 ### 6. Profession Analysis
-![Profession Analysis](./Profession.jpeg)
+### 6. Profession Analysis
+![Profession Analysis](./Images/Profession.jpeg)
 
 ## 🔍 Key Insights
 
